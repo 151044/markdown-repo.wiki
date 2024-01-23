@@ -1,7 +1,7 @@
 # Arts CC categories
 For ease of discussion, I have grouped the Arts CCs into the following categories:
 - [Creative Arts](https://github.com/151044/markdown-repo/wiki/Arts-CC#creative-arts-1)
-- Performing Arts
+- [Performing Arts](https://github.com/151044/markdown-repo/wiki/Arts-CC#performing-arts-1)
 - Visual Arts
 - Music
 - Literature
