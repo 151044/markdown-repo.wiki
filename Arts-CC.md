@@ -9,7 +9,7 @@ For ease of discussion, I have grouped the Arts CCs into the following categorie
 - Architecture
 
 # General Comments
-# The Entire Category
+## The Entire Category
 Most of these courses can and will have their grading curve ruined by people who already know the subject at an expert level. Please do **not** go into most of these knowing nothing and expect to get a good grade with the normal amount of effort. 
 
 ## Creative Arts
