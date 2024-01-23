@@ -35,6 +35,11 @@ The Film and Anime CCs are on analyzing the themes behind film and anime. There 
 ## Architecture
 The smallest course group which only has 2 courses focusing on Western architecture. The sole instructor for both has mixed reviews complaining about grading in general. There are no Chinese architecture courses in UST.
 
+# Per-Category Course Comments
+## Creative Arts
+### COMP 1943
+ 
+
 # Notes
 Note that if you have free credits in the broadening area (applies to those who have international qualifications like IB and IAL) credit transfer, you are **strongly recommended** to use one of your credits towards fulfilling the Arts CC area, unless you have a course which you're familiar or interested in. 
 
