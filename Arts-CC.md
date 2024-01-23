@@ -52,7 +52,9 @@ The smallest course group which only has 2 courses focusing on Western architect
 
 **Grading Scheme**: 
 3 Assignments 45% (10, 15, 20%)
+
 Final Project 45%
+
 Peer & Research Ratings 10%
 
 **UST Space Grading (Content/Teaching/Grading/Workload)**:B+/B/A-/B+
@@ -74,8 +76,11 @@ Peer & Research Ratings 10%
 
 **Grading Scheme**:
 Attendance and Participation 10%
+
 Midterm Assignment 1 20%
+
 Midterm Assignment 2 30%
+
 Final Presentation 40% 
 
 **UST Space Grading (Content/Teaching/Grading/Workload)**: C/E/B-/A (from CORE 1660 data)
