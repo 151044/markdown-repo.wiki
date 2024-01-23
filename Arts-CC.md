@@ -233,6 +233,34 @@ Final exam 30%
 
 **Comments**: Although this isn't exactly as hands-on as its companion course, you still get a chance to participate in the backstage work of three Cantonese Operas, which is quite a rare experience. Course language is Cantonese, which may be a plus for local students. Final focuses a lot on memorization.
 
+### HUMA 1672
+**Course Name**: Studio Arts Workshops: Cantonese Opera
+
+**Course Code**: HUMA 1672
+
+**Areas Co-Listed**: N/A
+
+**Also Known As**: CORE 1662
+
+**Credits**: 3
+
+**Course Content**: This course will allow students enrolled to HUMA1671/CORE1661 Cantonese Opera in Hong Kong Culture to have hands-on experience of Cantonese opera. Students will learn the four basic performance skills of Cantonese opera, namely, singing, reciting, acting and fencing （唱、做、唸、打）, and will participate in a performance of an abridged version of The Floral Princess《帝女花》on 5th May, 2023 in collaboration with a number of professional artists.
+
+**Grading Scheme**:
+Course participation 40%
+
+Peer evaluation 20%
+
+Participation in final performance 30%
+
+Learning portfolio 10%
+
+**Last Offered**: 22-23 Spring
+
+**UST Space Grading (Content/Teaching/Grading/Workload)**: N/A
+
+**Comments**: This is the only 1 credit course in the Arts CC curriculum, and by itself does not satisfy the entire requirement. The course is graded DI/PA/F, and has a co-requisite of HUMA 1671/CORE 1661. The workload for this course seems to be heavy from the syllabus, but it may offer better insights into the theory in HUMA 1671.
+
 # Notes
 Note that if you have free credits in the broadening area (applies to those who have international qualifications like IB and IAL) credit transfer, you are **strongly recommended** to use three of your credits towards fulfilling the Arts CC area, unless you have a course which you're familiar or interested in. 
 
