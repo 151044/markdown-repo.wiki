@@ -2,7 +2,7 @@
 For ease of discussion, I have grouped the Arts CCs into the following categories:
 - [Creative Arts](https://github.com/151044/markdown-repo/wiki/Arts-CC#creative-arts-1)
 - [Performing Arts](https://github.com/151044/markdown-repo/wiki/Arts-CC#performing-arts-1)
-- Visual Arts
+- [Visual Arts](https://github.com/151044/markdown-repo/wiki/Arts-CC#visual-arts-1)
 - Music
 - Literature
 - Film and Anime
@@ -294,6 +294,42 @@ Performance Review 5%
 **UST Space Grading (Content/Teaching/Grading/Workload)**: B-/B-/B-/C-
 
 **Comments**: This course allows students to actually act and produce a musical from the ground up, which is a very rare opportunity. However, the top reviews about the instructors are rather worrying, and the workload to produce something of this magnitude well is very high. The grading is unclear and subjective, so do not expect a good grade/ explanation for how you got this grade.
+
+## Visual Arts
+### HUMA 1231
+**Course Name**: Popular Culture of East Asia
+
+**Course Code**: HUMA 1231
+
+**Areas Co-Listed**: N/A
+
+**Also Known As**: N/A
+
+**Credits**: 3
+
+**Course Content**: This course provides an overview of the various forms of popular culture – food, music, film, TV drama, manga/anime, literature, art and design – in modern East Asia. It explores not only the “uniqueness” of each location’s popular genres but also the
+shared interconnectedness among different East Asian cultures.
+
+The key questions that this course attempt to raise and address are – How does East Asian popular culture reflect people’s desire for “modernity” or “modernization” at each location? How has each cultural “wave” or “craze” significantly influenced East Asian relations in the post-WWII period? Moreover, as global fascination with East Asian popular culture continues to grow, how has such regional “soft power” begun to inspire global aesthetics and transform both public imagination and understanding of East Asia?
+
+By placing the issues of “modernity vs. modernization” and “localization vs. globalization” in the heart of our discussions, this course aims to develop students’ critical thinking beyond the seemingly popular trends and inspire them to form their own reflections and creative responses to the prevalent cultural phenomena that they experience everyday. The special focus of semester is East Asian food culture in cinema/TV.
+
+**Grading Scheme**: 
+Class Participation 10%
+
+In-class quiz 30%
+
+Final paper 30%
+
+Group Project (30%)
+- One creative art 15%
+- One paper 15%
+
+**Last Offered**: 20-21 Fall
+
+**UST Space Grading (Content/Teaching/Grading/Workload)**: A-/A-/B+/B
+
+**Comments**: I struggled to place this course in any category, since the reviews say it's actually mostly about food in general. The final project is about creating anything you want though. Seems to be a decent course in general, but the course is no longer being offered regularly in the past four years. 
 
 # Notes
 Note that if you have free credits in the broadening area (applies to those who have international qualifications like IB and IAL) credit transfer, you are **strongly recommended** to use three of your credits towards fulfilling the Arts CC area, unless you have a course which you're familiar or interested in. 
