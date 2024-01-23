@@ -87,6 +87,32 @@ Final Presentation 40%
 
 **Comments**: Despite the review, the course seems to have a heavy workload (you are required to submit parts of your art creation process as well as the final product), and you are required to pay for the materials yourself (~$350 estimated by the instructor). There has been complaints about the professionalilty of the instructor, and the teaching seemed to be poor in general.
 
+### HUMA 1154
+**Course Name**: Photography
+
+**Course Code**: HUMA 1154
+
+**Areas Co-Listed**: N/A
+
+**Also Known As**: CORE 1666
+
+**Credits**: 3
+
+**Course Content**: This course provides an overview of the various forms of Photography, explores the relationship between visual communication and art. The course will examine the collaborative process between light and graphic, concepts and skills. The increasing influences of images and trends from visual media will also be discussed.
+
+**Grading Scheme**:
+Attendance (10%)
+
+Midterm Project 1 (20%)
+
+Midterm Project 2 (30%)
+
+Final Project (40%)
+
+**UST Space Grading (Content/Teaching/Grading/Workload)**: E-/D+/E-/E- (aggregated with CORE 1666)
+
+**Comments**: Nearly universally bad reviews for everything. Teaching does not cover important photographic concepts at all. You are required to obtain a digital camera for each class with manual mode, which might be cost-prohibitive for most students. Grading seemed to be generally poor.
+
 # Notes
 Note that if you have free credits in the broadening area (applies to those who have international qualifications like IB and IAL) credit transfer, you are **strongly recommended** to use one of your credits towards fulfilling the Arts CC area, unless you have a course which you're familiar or interested in. 
 
