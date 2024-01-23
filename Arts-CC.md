@@ -113,6 +113,32 @@ Final Project (40%)
 
 **Comments**: Nearly universally bad reviews for everything. Teaching does not cover important photographic concepts at all. You are required to obtain a digital camera for each class with manual mode, which might be cost-prohibitive for most students. Grading seemed to be generally poor.
 
+### HUMA 1155
+**Course Name**: Video Art
+
+**Course Code**: HUMA 1155
+
+**Areas Co-Listed**: N/A
+
+**Also Known As**: CORE 1667
+
+**Credits**: 3
+
+**Course Content**: Video Art is an art form combined varies medium, moving images, sound, and multimedia elements. This special art form involves experimentation, concept implementation and editing. In the course, we will explore varies camera skills, styles and concept. Exercise practices to achieve certain features and concepts of video art.
+
+**Grading Scheme**:
+Attendance (10%)
+
+Midterm Project 1 (20%)
+
+Midterm Project 2 (30%)
+
+Final Project (40%)
+
+**UST Space Grading (Content/Teaching/Grading/Workload)**: D-/D-/D/E
+
+**Comments**: Teaching does not involve a lot of video editing skills. Prof tends to slip into Cantonese, so it may be non-international friendly. Grading is not transparent. 
+
 # Notes
 Note that if you have free credits in the broadening area (applies to those who have international qualifications like IB and IAL) credit transfer, you are **strongly recommended** to use one of your credits towards fulfilling the Arts CC area, unless you have a course which you're familiar or interested in. 
 
