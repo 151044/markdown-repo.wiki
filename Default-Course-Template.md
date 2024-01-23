@@ -1,17 +1,17 @@
-Course Name:
+**Course Name**:
 
-Course Code:
+**Course Code**:
 
-Areas Co-Listed: N/A
+**Areas Co-Listed**: N/A
 
-Also Known As: N/A
+**Also Known As**: N/A
 
-Credits: 3
+**Credits**: 3
 
-Course Content:
+**Course Content**:
 
-Grading Scheme:
+**Grading Scheme**:
 
-UST Space Grading (Content/Teaching/Grading/Workload):
+**UST Space Grading (Content/Teaching/Grading/Workload)**:
 
-Comments:
+**Comments**:
