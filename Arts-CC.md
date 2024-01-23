@@ -261,6 +261,40 @@ Learning portfolio 10%
 
 **Comments**: This is the only 1 credit course in the Arts CC curriculum, and by itself does not satisfy the entire requirement. The course is graded DI/PA/F, and has a co-requisite of HUMA 1671/CORE 1661. The workload for this course seems to be heavy from the syllabus, but it may offer better insights into the theory in HUMA 1671.
 
+### HUMA 2105
+**Course Name**: Music, Drama and Theatre
+
+**Course Code**: HUMA 2105
+
+**Areas Co-Listed**: N/A
+
+**Also Known As**: N/A
+
+**Credits**: 3
+
+**Course Content**: This course will guide the students to create, produce, and perform their own musical theatre work! As musical theatre is a multi-faceted genre of artwork, this course would be suitable for students who are interested in language art, music, theatre, dance, or visual art. At the discretion of the instructor, an in-class or public performance will be offered during the end of the semester. NO PRIOR KNOWLEDGE or experience of performing arts required.
+
+**Grading Scheme**:
+Exam 20%
+
+Final Group Project/Presentation 20%
+
+2nd Group Project/Presentation 20%
+
+1st Group Project/Presentation 10%
+
+Attendance 10%
+
+Script Writing and Audition 15%
+
+Performance Review 5%
+
+**Last Offered**: 23-24 Fall
+
+**UST Space Grading (Content/Teaching/Grading/Workload)**: B-/B-/B-/C-
+
+**Comments**: This course allows students to actually act and produce a musical from the ground up, which is a very rare opportunity. However, the top reviews about the instructors are rather worrying, and the workload to produce something of this magnitude well is very high. The grading is unclear and subjective, so do not expect a good grade/ explanation for how you got this grade.
+
 # Notes
 Note that if you have free credits in the broadening area (applies to those who have international qualifications like IB and IAL) credit transfer, you are **strongly recommended** to use three of your credits towards fulfilling the Arts CC area, unless you have a course which you're familiar or interested in. 
 
