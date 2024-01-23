@@ -18,7 +18,7 @@ For the purposes of grouping, I have put most courses which focus on creating ar
 With the exception of COMP 1943 and HUMA 2107, most of these courses are taught by Chu Shun, who does not have the most stellar UST Space reviews. Unless you're confident in your ability to create these specific kinds of art like a professional, you are strongly advised to stay away from these.
 
 ## Performing Arts
-The courses in this category are on performing arts on a stage. UST offers Cantonese Opera courses and courses on performing musicals. The Chinese Opera courses are less hands on, but the musical course is very work-intensive. Prepare accordingly if you wish to take these courses/
+The courses in this category are on performing arts on a stage. UST offers Cantonese Opera courses and courses on performing musicals. The Chinese Opera courses are less hands on, but the musical course is very work-intensive. Prepare accordingly if you wish to take these courses.
 
 ## Visual Arts
 The courses in this category all focus on analyzing art, which may involve essay writing, quizzes, and (possibly) a lot of memorization. The courses for both Western and Chinese art. In particular, HUMA 1660 and HUMA 2660 in this category both satisfy the C-Comm area, so they are quite hard to register normally.
