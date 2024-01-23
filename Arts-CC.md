@@ -59,6 +59,29 @@ Peer & Research Ratings 10%
 
 **Comments**: The course focuses on editing music videos. You are not required to compose anything original. The lectures only show good work from previous years - there are not a lot of taught skills. If you are experienced, it should be easy; otherwise, you might need a lot more time to produce quality work. The grading seems to be generally good, but don't expect much if you're a beginner to editing videos.
 
+### HUMA 1150
+**Course Name**: Exploration of Drawing
+
+**Course Code**: HUMA 1150
+
+**Areas Co-Listed**: N/A
+
+**Also Known As**: CORE 1660
+
+**Credits**: 3
+
+**Course Content**: Drawing is a foundational form of communication extending from prehistoric times to the work of modern-day artists and designers. The creative use of lines, shapes, and textures is both a form of expression and a tool to sharpen one’s thinking and message. In this course, students will explore various types of techniques, mediums, styles, and materials, and learn concepts and history relevant to the fine arts and related industry.
+
+**Grading Scheme**:
+Attendance and Participation 10%
+Midterm Assignment 1 20%
+Midterm Assignment 2 30%
+Final Presentation 40% 
+
+**UST Space Grading (Content/Teaching/Grading/Workload)**: C/E/B-/A (from CORE 1660 data)
+
+**Comments**: Despite the review, the course seems to have a heavy workload (you are required to submit parts of your art creation process as well as the final product), and you are required to pay for the materials yourself (~$350 estimated by the instructor). There has been complaints about the professionalilty of the instructor, and the teaching seemed to be poor in general.
+
 # Notes
 Note that if you have free credits in the broadening area (applies to those who have international qualifications like IB and IAL) credit transfer, you are **strongly recommended** to use one of your credits towards fulfilling the Arts CC area, unless you have a course which you're familiar or interested in. 
 
