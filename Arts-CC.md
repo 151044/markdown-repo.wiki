@@ -176,6 +176,32 @@ Final Project (40%)
 
 **Comments**: As above. Boring teaching, poor grading in general, lack of transparency. High level of expectation - don't take this course if your only experience is from primary school.
 
+### HUMA 2107
+**Course Name**: Introduction to Electronic Music Composition
+
+**Course Code**: HUMA 2107
+
+**Areas Co-Listed**: N/A
+
+**Also Known As**: N/A
+
+**Credits**: 3
+
+**Course Content**: This course will offer an open, creative environment for self‐expression through composition of electronic music. We will explore the nature of sound and approaches to its organization ‐‐ listening deeply to music and the world around us ‐‐ and cover theory and practice in digital audio signal processing. Since we will be working with “concrete sound,” students need not have any prior experience in music notation or composition to participate in the course. The course will culminate in a open concert‐presentation of final works that students will have developed over the semester.
+
+**Grading Scheme**: 
+Written assignment 25%
+
+Presentation 60%
+
+Attendance/participation 15%
+
+**Last Offered**: 23-24 Spring
+
+**UST Space Grading (Content/Teaching/Grading/Workload)**: A/A-/A-/B
+
+**Comments**: A decent but very hard to reg course. Acceptable for non-music-background students, but be prepared to put in more work. Prof teaches well and gives constructive feedback. There will be very strong people in the class though, so if you want to guarantee an A+ and don't have the background this might not be the course for you.
+
 # Notes
 Note that if you have free credits in the broadening area (applies to those who have international qualifications like IB and IAL) credit transfer, you are **strongly recommended** to use three of your credits towards fulfilling the Arts CC area, unless you have a course which you're familiar or interested in. 
 
