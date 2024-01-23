@@ -38,7 +38,26 @@ The smallest course group which only has 2 courses focusing on Western architect
 # Per-Category Course Comments
 ## Creative Arts
 ### COMP 1943
- 
+Course Name: Creative Sound and Video Design
+
+Course Code: COMP 1943
+
+Areas Co-Listed: T
+
+Also Known As: N/A (But COMP 4441, which is **not a CC**, has the same content)
+
+Credits: 3
+
+Course Content: This experiential project course will provide hands-on experiences in creating music videos and movie/game trailers by creatively remixing music, recutting video, and applying effects. It will provide a creative outlet where students can apply their problem-solving skills in a deep and engaging way to create music remixes, mashups, character videos, and reimagined video stories. It will also give students a chance to work with emerging video technologies. Whether students have music and video editing background or not, this course will provide them a chance to create like a sound designer, video editor, and director. For each of their music video creations, students will also create a behind the-scenes commentary video that describes what they did and how they did it. They will share their creations and commentaries in class, and learn from and be inspired by one another.
+
+Grading Scheme: 
+3 Assignments 45% (10, 15, 20%)
+Final Project 45%
+Peer & Research Ratings 10%
+
+UST Space Grading (Content/Teaching/Grading/Workload):B+/B/A-/B+
+
+Comments: The course focuses on editing music videos. You are not required to compose anything original. The lectures only show good work from previous years - there are not a lot of taught skills. If you are experienced, it should be easy; otherwise, you might need a lot more time to produce quality work. The grading seems to be generally good, but don't expect much if you're a beginner to editing videos.
 
 # Notes
 Note that if you have free credits in the broadening area (applies to those who have international qualifications like IB and IAL) credit transfer, you are **strongly recommended** to use one of your credits towards fulfilling the Arts CC area, unless you have a course which you're familiar or interested in. 
