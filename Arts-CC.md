@@ -57,6 +57,8 @@ Final Project 45%
 
 Peer & Research Ratings 10%
 
+**Last Offered**: 23-24 Fall
+
 **UST Space Grading (Content/Teaching/Grading/Workload)**:B+/B/A-/B+
 
 **Comments**: The course focuses on editing music videos. You are not required to compose anything original. The lectures only show good work from previous years - there are not a lot of taught skills. If you are experienced, it should be easy; otherwise, you might need a lot more time to produce quality work. The grading seems to be generally good, but don't expect much if you're a beginner to editing videos.
@@ -82,6 +84,8 @@ Midterm Assignment 1 20%
 Midterm Assignment 2 30%
 
 Final Presentation 40% 
+
+**Last Offered**: 23-24 Spring
 
 **UST Space Grading (Content/Teaching/Grading/Workload)**: C/E/B-/A (from CORE 1660 data)
 
@@ -109,6 +113,8 @@ Midterm Project 2 (30%)
 
 Final Project (40%)
 
+**Last Offered**: 23-24 Spring
+
 **UST Space Grading (Content/Teaching/Grading/Workload)**: E-/D+/E-/E- (aggregated with CORE 1666)
 
 **Comments**: Nearly universally bad reviews for everything. Teaching does not cover important photographic concepts at all. You are required to obtain a digital camera for each class with manual mode, which might be cost-prohibitive for most students. Grading seemed to be generally poor.
@@ -135,9 +141,40 @@ Midterm Project 2 (30%)
 
 Final Project (40%)
 
-**UST Space Grading (Content/Teaching/Grading/Workload)**: D-/D-/D/E
+**UST Space Grading (Content/Teaching/Grading/Workload)**: D-/D-/D/E (aggregated with CORE 1667)
+
+**Last Offered**: 23-24 Spring
 
 **Comments**: Teaching does not involve a lot of video editing skills. Prof tends to slip into Cantonese, so it may be non-international friendly. Grading is not transparent. 
+
+### HUMA 1156
+**Course Name**: Exploration of Chinese Calligraphy
+
+**Course Code**: HUMA 1156
+
+**Areas Co-Listed**: N/A
+
+**Also Known As**: CORE 1669
+
+**Credits**: 3
+
+**Course Content**: Chinese Calligraphy is one of the most unique traditional art form in Asia. This course will develop students' appreciation of various types of Chinese Calligraphy.
+The course provides practical writing workshops which can encourage students’ interest and experience the progress; deepen students’ understanding basic calligraphic skill and generate visual creativity. It prepares students having better overviews of Chinese culture.
+
+**Grading Scheme**:
+Attendance (10%)
+
+Midterm Project 1 (20%)
+
+Midterm Project 2 (30%)
+
+Final Project (40%)
+
+**Last Offered**: 23-24 Fall
+
+**UST Space Grading (Content/Teaching/Grading/Workload)**: C+/D-/D+/C- (aggregated with CORE 1669)
+
+**Comments**: As above. Boring teaching, poor grading in general, lack of transparency. High level of expectation - don't take this course if your only experience is from primary school.
 
 # Notes
 Note that if you have free credits in the broadening area (applies to those who have international qualifications like IB and IAL) credit transfer, you are **strongly recommended** to use three of your credits towards fulfilling the Arts CC area, unless you have a course which you're familiar or interested in. 
