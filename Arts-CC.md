@@ -202,6 +202,37 @@ Attendance/participation 15%
 
 **Comments**: A decent but very hard to reg course. Acceptable for non-music-background students, but be prepared to put in more work. Prof teaches well and gives constructive feedback. There will be very strong people in the class though, so if you want to guarantee an A+ and don't have the background this might not be the course for you.
 
+## Performing Arts
+### HUMA 1671
+**Course Name**: Cantonese Opera in Hong Kong Culture
+
+**Course Code**: HUMA 1671
+
+**Areas Co-Listed**: H
+
+**Also Known As**: CORE 1661
+
+**Credits**: 3
+
+**Course Content**: The “culture” of a community encompasses social and personal behaviour, language and dialects, visual and performing arts, economic activities and the ideas, beliefs, and customs of its people. As a traditional genre of performing arts unique to Hong Kong, Cantonese opera has a long history of development and is entwined to arguably all such aspects of Hong Kong culture. Set within the socio-cultural context of Hong Kong, this course explores the genre in terms of its course of development, repertory, plots, script structure, performing techniques such as singing, acting, reciting and fencing, troupe organisation, training of artists, performing venues including commercial theatre and the bamboo stage, and its marketing strategies, aiming at unfolding to the students how an art form should be appreciated through the aesthetical, functional and even commercial perspectives.
+
+**Grading Scheme**: 
+Class participation 10%
+
+Fieldwork participation I: Ritual performance 10%
+
+Fieldwork participation II: Commercial performance 10%
+
+Term Report 40%
+
+Final exam 30%
+
+**Last Offered**: 22-23 Spring
+
+**UST Space Grading (Content/Teaching/Grading/Workload)**: D/C/C/E
+
+**Comments**: Although this isn't exactly as hands-on as its companion course, you still get a chance to participate in the backstage work of three Cantonese Operas, which is quite a rare experience. Course language is Cantonese, which may be a plus for local students. Final focuses a lot on memorization.
+
 # Notes
 Note that if you have free credits in the broadening area (applies to those who have international qualifications like IB and IAL) credit transfer, you are **strongly recommended** to use three of your credits towards fulfilling the Arts CC area, unless you have a course which you're familiar or interested in. 
 
